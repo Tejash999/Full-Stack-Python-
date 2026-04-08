@@ -41,3 +41,7 @@ git merge branch_name
 # master branch merge
 
 # implement git in Falgun folder
+
+#push code to github 
+git branch -M main
+git push -u origin main
