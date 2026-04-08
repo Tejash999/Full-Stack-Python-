@@ -1,0 +1,43 @@
+# Git Initialization: start tracking the folder 
+git init
+
+# add to git 
+git add file_name #[add file_name for tracking]
+git add . #[add all the files in current directpry for tracking]
+
+# create log
+git commit -m "your message for this commit"
+
+# show current status of the folder 
+git status
+
+# see pervious logs
+git log 
+
+# git configuration 
+git config --global user.name "your_name"
+git config --global user.email "your_email"
+
+# view all branch
+git branch
+
+# create new branch 
+git branch branch_name
+
+# switch branch
+git checkout branch_name 
+
+# create new branch and change to that branch
+git checkout -b branch_name 
+
+# rename current branch
+git branch -M main 
+
+# merge branch 
+git merge branch_name 
+
+# ram branch: create a file-> add some data -> commit
+# shyam branch: create a file-> add some data -> commit
+# master branch merge
+
+# implement git in Falgun folder
